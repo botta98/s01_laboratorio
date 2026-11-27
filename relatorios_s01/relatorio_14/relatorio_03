@@ -1,0 +1,11 @@
+% Regra 3:
+rivais(A, B) :-
+    mestre(M, A),
+    mestre(M, B),
+    A \= B,
+    cla(A, ClaA),
+    cla(B, ClaB),
+    ClaA \= ClaB.
+
+% Query 3:
+% ?- rivais(naruto, Rival).
