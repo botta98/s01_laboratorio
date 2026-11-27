@@ -1,0 +1,11 @@
+% Factos a adicionar junto aos restantes mestre/2:
+mestre(sasuke, boruto).
+mestre(naruto, boruto).
+
+% Regra 1:
+aprendiz_de_elite(Ninja) :-
+    (mestre(kakashi, Ninja) ; mestre(sasuke, Ninja)),
+    (natureza(Ninja, raio) ; natureza(Ninja, fogo)).
+
+% Query 1:
+% ?- aprendiz_de_elite(Ninja).
