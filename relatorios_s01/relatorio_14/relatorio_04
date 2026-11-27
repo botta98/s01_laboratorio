@@ -1,0 +1,11 @@
+% Regra 4 - Caso base
+linhagem(Mestre, Discipulo) :-
+    mestre(Mestre, Discipulo).
+
+% Regra 4 - Passo recursivo
+linhagem(Mestre, Discipulo) :-
+    mestre(Mestre, Intermediario),
+    linhagem(Intermediario, Discipulo).
+
+% Query 4:
+% ?- linhagem(jiraiya, X).
